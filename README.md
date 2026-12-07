@@ -44,7 +44,8 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ItzLumi-dev&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=0d9488)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ItzLumi-dev&layout=compact&theme=transparent&hide_border=true&title_color=2563eb)
+![GitHub Followers](https://img.shields.io/github/followers/ItzLumi-dev?style=flat-square&color=004cca)
+![Repo Stars](https://img.shields.io/github/stars/ItzLumi-dev/iris-rescue-rover?style=flat-square&color=006a6a)
+![Last Commit](https://img.shields.io/github/last-commit/ItzLumi-dev/iris-rescue-rover?style=flat-square&color=334155)
 
 </div>
